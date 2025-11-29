@@ -53,6 +53,11 @@ int ReadWriteNumber()
 int main()
 {
 	int number = ReadWriteNumber();
-	bool prime = IsPrime(number);		
+	bool positivity = IsPositive(number);
+	
+	if(!positivity)
+		return -1;
+
+	bool prime = IsPrime(number);
 	return 0;
 }
