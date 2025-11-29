@@ -31,6 +31,17 @@ bool IsPrime(int number)
 	return true;	
 }
 
+bool IsPositive(int number)
+{
+	if(number < 0)
+	{
+		std::cout << number << " is not a positive number. Exiting...\n";
+		return false;
+	}
+	
+	return true;
+}
+
 int ReadWriteNumber()
 {
 	int number;
